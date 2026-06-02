@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom | Discover Your Dream Destination</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Discover ideal destinations based on your preferences with TravelBloom. Explore beaches, temples, and countries worldwide.">
+</head>
+<body>
+    <nav>
+        <div class="logo">TravelBloom</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Enter 'beach', 'temple', 'country'...">
+            <button id="btnSearch">Search</button>
+            <button id="btnClear">Clear</button>
+        </div>
+    </nav>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>Explore the World's Best Destinations</h1>
+            <p>Welcome to TravelBloom! We help you discover ideal destinations based on your preferences. Whether you're looking for serene beaches, historic temples, or vibrant cities across different countries, we have the perfect recommendations for your next unforgettable journey. Start exploring now by using our interactive search!</p>
+            <a href="#searchInput" class="btn-primary" onclick="document.getElementById('searchInput').focus(); return false;">Start Exploring</a>
+        </div>
+        
+        <div class="results-container" id="resultsContainer">
+            <!-- Search results will be injected here by travel_recommendation.js -->
+        </div>
+    </main>
+
+    <script src="travel_recommendation.js"></script>
+</body>
+</html>

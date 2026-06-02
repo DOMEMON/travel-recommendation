@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | TravelBloom</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Contact TravelBloom for any inquiries, feedback, or support regarding our travel recommendation platform.">
+</head>
+<body>
+    <nav>
+        <div class="logo">TravelBloom</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html" class="active">Contact Us</a></li>
+        </ul>
+        <div class="search-container" style="visibility: hidden;">
+            <input type="text" placeholder="Search...">
+            <button>Search</button>
+            <button>Clear</button>
+        </div>
+    </nav>
+
+    <main class="page-container">
+        <div class="glass-panel">
+            <h1>Contact Us</h1>
+            <p>Have questions, suggestions, or need assistance planning your next trip? We'd love to hear from you! Please fill out the form below, and our team will get back to you as soon as possible.</p>
+            
+            <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Thank you for reaching out! Your message has been received.');">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required placeholder="Write your message here..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
